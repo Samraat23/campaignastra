@@ -1,0 +1,51 @@
+[
+  {
+    "quote": "Nimbus rebuilt our marketing site in six weeks and our demo requests doubled within the first month. They asked better questions about our business than agencies twice their size.",
+    "name": "Elena Marsh",
+    "role": "VP Marketing",
+    "company": "Fieldnote",
+    "rating": 5
+  },
+  {
+    "quote": "We came in expecting a typical agency hand-off and got something closer to an extension of our own product team. Communication was constant, and nothing shipped without us understanding why.",
+    "name": "Marcus Webb",
+    "role": "Head of Product",
+    "company": "Harbor & Co.",
+    "rating": 5
+  },
+  {
+    "quote": "The SEO program Jonah's team built took us from page three to consistently ranking in the top five for our core keywords in under a year. Organic is now our largest acquisition channel.",
+    "name": "Priya Anand",
+    "role": "Growth Lead",
+    "company": "Kindly",
+    "rating": 5
+  },
+  {
+    "quote": "Our internal tool used to be a spreadsheet held together with hope. Nimbus turned it into software our ops team actually enjoys using, and it hasn't gone down once since launch.",
+    "name": "Diego Fuentes",
+    "role": "COO",
+    "company": "Loop Systems",
+    "rating": 5
+  },
+  {
+    "quote": "What stood out was the design system they left us with. Six months later, our own team is still building new pages inside it without ever needing to call Nimbus back in.",
+    "name": "Hannah Ostrowski",
+    "role": "Design Manager",
+    "company": "Marlow",
+    "rating": 4
+  },
+  {
+    "quote": "They rebuilt our email flows from scratch and email went from an afterthought to nearly a third of our revenue. Fast, clear communicators from strategy through to build.",
+    "name": "Owen Blackwood",
+    "role": "Ecommerce Director",
+    "company": "Northwind Labs",
+    "rating": 5
+  },
+  {
+    "quote": "Our app launch was the smoothest product release we've had. Nimbus caught issues in QA that would have been ugly in the app store reviews, and they caught them before we ever saw them.",
+    "name": "Ines Dubois",
+    "role": "Founder",
+    "company": "Petal",
+    "rating": 5
+  }
+]

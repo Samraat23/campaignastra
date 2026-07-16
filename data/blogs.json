@@ -1,0 +1,116 @@
+[
+  {
+    "slug": "signs-your-website-is-costing-you-customers",
+    "title": "5 Signs Your Website Is Quietly Costing You Customers",
+    "excerpt": "Slow load times and confusing navigation don't announce themselves — they just show up as visitors who leave without telling you why. Here's how to spot the leaks.",
+    "content": [
+      "Most underperforming websites don't fail loudly. There's no error message, no obvious broken page — just a slow, steady drain of visitors who leave before they ever tell you why. If your traffic looks healthy but conversions don't match, the problem is usually one of a handful of quiet culprits.",
+      "The first is load time. Every additional second before your page is interactive costs you a measurable percentage of visitors, and mobile users are far less patient than desktop ones. If you haven't checked your Core Web Vitals in the last quarter, that's the first place to look.",
+      "The second is navigation that makes sense to your team but not to a first-time visitor. You know where everything lives because you built it. Someone landing from a Google search or an ad doesn't have that context, and they won't dig for it.",
+      "The third is a call to action that's technically present but practically invisible — buried below the fold, competing with six other buttons, or worded so vaguely that visitors aren't sure what happens if they click it.",
+      "The fourth is a mismatch between what your ads or emails promise and what the landing page actually delivers. That gap is where trust — and conversions — quietly leak away.",
+      "The fifth is neglecting mobile as a genuinely separate experience rather than a scaled-down desktop site. More than half of most B2C traffic, and a growing share of B2B traffic, now arrives on a phone.",
+      "None of these are dramatic problems, which is exactly why they're easy to miss. The fix usually isn't a full redesign — it's a focused audit against real analytics, followed by targeted changes to the handful of pages that matter most."
+    ],
+    "category": "Web Design",
+    "author": "Maya Holbrook",
+    "date": "2026-06-02",
+    "readingTime": "6 min read",
+    "tags": ["Web Design", "Conversion", "UX"],
+    "coverGradient": "sky-lavender"
+  },
+  {
+    "slug": "seo-basics-that-still-move-the-needle",
+    "title": "The SEO Basics That Still Move the Needle in 2026",
+    "excerpt": "Search has gotten more complicated, but the fundamentals that actually drive rankings haven't changed nearly as much as the industry likes to suggest.",
+    "content": [
+      "Every year brings a fresh wave of SEO predictions, and every year the businesses that actually win are the ones executing on fundamentals that have been true for a decade. Search evolves, but the core mechanics of what search engines reward have stayed remarkably stable.",
+      "Technical health still comes first. If your site is slow, poorly structured, or hard to crawl, no amount of content strategy will compensate. This is the unglamorous work — fixing redirect chains, cleaning up duplicate content, and making sure your XML sitemap actually reflects your site.",
+      "Search intent still matters more than keyword density. Google has gotten dramatically better at understanding what a searcher actually wants, which means content written to satisfy an algorithm reads as thin and underperforms content written to genuinely answer a question.",
+      "Internal linking remains one of the most underused levers available. A well-structured internal linking strategy distributes authority across your site and helps both users and crawlers understand what matters most.",
+      "Links from credible, relevant sources still carry real weight. The tactics for earning them have shifted toward genuine digital PR and away from anything resembling a link farm, but the underlying principle — that other reputable sites vouching for you matters — hasn't gone anywhere.",
+      "The businesses that treat SEO as a quarterly checklist rarely see compounding results. The ones that treat it as an ongoing discipline, tied to actual content and product decisions, are the ones still ranking well three years from now."
+    ],
+    "category": "SEO",
+    "author": "Jonah Abrams",
+    "date": "2026-05-14",
+    "readingTime": "7 min read",
+    "tags": ["SEO", "Content Strategy", "Growth"],
+    "coverGradient": "lavender-sky"
+  },
+  {
+    "slug": "designing-onboarding-people-dont-abandon",
+    "title": "Designing Onboarding Flows People Don't Abandon Halfway Through",
+    "excerpt": "The best onboarding doesn't try to explain everything at once. It gets a new user to one real moment of value as fast as honestly possible.",
+    "content": [
+      "Onboarding drop-off is one of the most common product problems we see, and it's almost never solved by adding more explanation. In fact, the opposite is usually true — the products with the strongest activation rates tend to explain less, not more.",
+      "The goal of onboarding isn't to teach someone your entire product. It's to get them to one genuine moment of value as quickly as possible, so they have a reason to come back and learn the rest.",
+      "That means resisting the urge to front-load every feature into a welcome tour. Most users skip tours entirely, and the ones who don't tend to forget the details within minutes. Progressive disclosure — surfacing features when they're actually relevant — consistently outperforms exhaustive upfront explanation.",
+      "It also means being honest about what's required versus what's optional. Every additional field, permission request, or setup step is a chance for someone to abandon the flow. Audit your onboarding ruthlessly for anything that can be deferred until after that first moment of value.",
+      "Finally, test with people who've never seen your product before. Internal teams lose the ability to see their own onboarding with fresh eyes almost immediately — what feels obvious to you after months of building it is rarely obvious to someone encountering it for the first time."
+    ],
+    "category": "UX Design",
+    "author": "Priya Chandra",
+    "date": "2026-04-22",
+    "readingTime": "5 min read",
+    "tags": ["UX Design", "Product", "Onboarding"],
+    "coverGradient": "sky-slate"
+  },
+  {
+    "slug": "when-to-build-custom-software-vs-buy",
+    "title": "When It Actually Makes Sense to Build Custom Software Instead of Buying It",
+    "excerpt": "Off-the-shelf tools are the right call more often than founders think. Here's a practical framework for knowing when a custom build is genuinely worth it.",
+    "content": [
+      "The default advice in most startup circles is 'buy, don't build,' and for good reason — most workflow problems are solved well enough by existing software, and building custom tooling is expensive in both money and attention.",
+      "But that advice breaks down at a predictable point: when your workflow is genuinely core to your competitive advantage, and no off-the-shelf tool fits it without significant compromise. If you're bending your actual process to match a tool's limitations, that's a signal worth paying attention to.",
+      "A useful test is to count the workarounds. If your team maintains a spreadsheet alongside your SaaS tool to handle the parts it can't, or if onboarding a new hire requires explaining three exceptions to how the tool 'should' work, you're already paying the cost of custom software without getting the benefit of software built for you.",
+      "Cost is the other half of the equation, and it's often misjudged in both directions. Custom software is more expensive upfront than a subscription, but the comparison should be against the total cost of the workarounds, lost time, and lost data quality that come with forcing a mismatched tool to work.",
+      "If you do decide to build, start smaller than feels comfortable. The teams that succeed with custom software tend to ship a narrow, working version of the core workflow first, then expand — not attempt to replace every spreadsheet and Slack workaround in one release."
+    ],
+    "category": "Product",
+    "author": "Derek Osei",
+    "date": "2026-04-01",
+    "readingTime": "6 min read",
+    "tags": ["Product", "Engineering", "Strategy"],
+    "coverGradient": "lavender-slate"
+  },
+  {
+    "slug": "email-flows-every-ecommerce-brand-needs",
+    "title": "The Five Email Flows Every Ecommerce Brand Needs Before Anything Fancier",
+    "excerpt": "Before you build a clever re-engagement campaign, make sure these five foundational flows are actually in place. Most brands are missing at least two.",
+    "content": [
+      "Email marketing gets treated as a creative problem long before it's treated as a systems problem, and that ordering is backwards. Before investing in clever one-off campaigns, most ecommerce brands are better served making sure five foundational flows are solid.",
+      "The welcome flow comes first. It's the highest-engagement email a new subscriber will ever receive from you, and far too many brands waste it on a single generic 'thanks for signing up' message instead of a short sequence that actually introduces the brand.",
+      "The abandoned cart flow is the most direct revenue recovery mechanism available to most stores, and yet it's frequently limited to a single reminder email instead of a short, well-timed sequence.",
+      "The post-purchase flow is where a lot of brands leave loyalty on the table. The period right after a purchase is when a customer is most engaged with your brand — it's the moment to set expectations, gather feedback, and plant the seed for a second purchase.",
+      "The win-back flow targets customers who've gone quiet. Done well, it recovers a meaningful percentage of otherwise-lost customers; done poorly, or not at all, that revenue simply disappears without anyone noticing.",
+      "The browse abandonment flow catches visitors who looked at a product but never added it to cart — a lower-intent signal than cart abandonment, but still one worth a lightly-timed nudge.",
+      "Get these five right before investing energy in more elaborate lifecycle marketing. They're unglamorous, but for most ecommerce brands, they're where the majority of email revenue actually comes from."
+    ],
+    "category": "Email Marketing",
+    "author": "Jonah Abrams",
+    "date": "2026-03-18",
+    "readingTime": "6 min read",
+    "tags": ["Email Marketing", "Ecommerce", "Growth"],
+    "coverGradient": "slate-sky"
+  },
+  {
+    "slug": "picking-a-design-system-that-survives-scale",
+    "title": "How to Pick a Design System That Survives Contact With Scale",
+    "excerpt": "A design system that looks tidy in Figma can still fall apart once real engineers, real deadlines, and real edge cases show up. Here's what actually holds up.",
+    "content": [
+      "Design systems tend to look great in the presentation where they're introduced and messier six months later, once real product work starts running through them. The gap between those two moments usually comes down to a handful of decisions made early on.",
+      "The first is component flexibility. Systems that are too rigid get forked and worked around the first time a real feature doesn't fit the mold, which quietly recreates the inconsistency the system was supposed to prevent.",
+      "The second is documentation that lives where engineers actually work, not just in a Figma file design reviews it. A system with strong Figma components and no corresponding code documentation tends to drift out of sync within a couple of sprints.",
+      "The third is ownership. Design systems that don't have a clear owner accountable for maintaining them tend to degrade gradually as different teams patch it in slightly different ways under deadline pressure.",
+      "The fourth is starting scope. Systems that try to cover every possible use case before they've been tested against real product work tend to guess wrong in ways that are expensive to unwind later. A narrower system, expanded deliberately as real needs emerge, tends to age better than a comprehensive one built speculatively.",
+      "None of this means design systems aren't worth the investment — they clearly are, for any team building more than a handful of screens. It just means the investment needs to account for maintenance and governance, not just the initial build."
+    ],
+    "category": "Design Systems",
+    "author": "Sofia Reyes",
+    "date": "2026-02-27",
+    "readingTime": "7 min read",
+    "tags": ["Design Systems", "UI Design", "Engineering"],
+    "coverGradient": "sky-lavender"
+  }
+]

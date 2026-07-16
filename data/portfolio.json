@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "fieldnote-marketing-site",
+    "title": "A marketing site that doubled demo requests",
+    "category": "Website Design & Development",
+    "summary": "Fieldnote's old site buried its product story under generic SaaS boilerplate. We rebuilt it around a clear narrative and a faster, lighter front end.",
+    "results": ["2.1x increase in demo requests", "38% faster page load", "Launched in 6 weeks"]
+  },
+  {
+    "slug": "harbor-customer-portal",
+    "title": "A customer portal that replaced four spreadsheets",
+    "category": "Custom Web Application Development",
+    "summary": "Harbor & Co. managed client onboarding across scattered spreadsheets and email threads. We built a single portal that brought the whole process together.",
+    "results": ["70% reduction in onboarding time", "One system replacing four tools", "Zero downtime since launch"]
+  },
+  {
+    "slug": "kindly-seo-program",
+    "title": "An SEO program that made organic the top channel",
+    "category": "Search Engine Optimization",
+    "summary": "Kindly relied almost entirely on paid acquisition. A year-long SEO program shifted the balance toward sustainable, compounding organic growth.",
+    "results": ["Organic traffic up 4.3x", "Top 5 ranking for 60+ core keywords", "Organic now largest channel"]
+  },
+  {
+    "slug": "loop-systems-internal-tool",
+    "title": "Internal software that operations teams actually enjoy",
+    "category": "Custom Web Application Development",
+    "summary": "Loop Systems ran logistics coordination through a shared spreadsheet. We designed and built purpose-made software around their actual workflow.",
+    "results": ["99.98% uptime since launch", "5 hours saved per week per operator", "Full team adoption in week one"]
+  },
+  {
+    "slug": "petal-mobile-app",
+    "title": "A mobile app launch with a clean app store debut",
+    "category": "Mobile App Development",
+    "summary": "Petal needed a cross-platform app for a hard launch date. We shipped on schedule with a smooth, well-reviewed store debut.",
+    "results": ["4.8 average App Store rating", "12-week build to launch", "Zero critical post-launch bugs"]
+  },
+  {
+    "slug": "northwind-email-lifecycle",
+    "title": "Lifecycle email that became a real revenue channel",
+    "category": "Email Marketing Services",
+    "summary": "Northwind Labs treated email as an afterthought. A full lifecycle rebuild turned it into close to a third of total revenue.",
+    "results": ["31% of total revenue from email", "3.2x increase in flow revenue", "Deliverability issues fully resolved"]
+  }
+]

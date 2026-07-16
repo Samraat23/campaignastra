@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "website-design-development",
+    "title": "Website Design & Development",
+    "shortDescription": "Marketing sites that load fast, read clearly, and turn visits into pipeline.",
+    "icon": "layout",
+    "heroHeadline": "A website that does its job while you sleep.",
+    "heroSubcopy": "We design and build marketing websites that make your best case for you — fast to load, easy to navigate, and structured around the actions you actually want visitors to take.",
+    "benefits": [
+      { "title": "Built for conversion, not just looks", "description": "Every page has a job. We map the visitor's path from landing to lead before we design a single pixel." },
+      { "title": "Genuinely fast", "description": "We obsess over Core Web Vitals so your site feels instant, on any connection." },
+      { "title": "Easy for your team to update", "description": "You get a CMS your marketing team can actually use, no ticket to engineering required." },
+      { "title": "Built to grow with you", "description": "Component-based builds mean new pages and campaigns ship in days, not sprints." }
+    ],
+    "features": [
+      { "title": "Custom design system", "description": "A reusable set of components matched to your brand, not a recycled theme." },
+      { "title": "Headless or traditional CMS", "description": "We recommend and set up whichever content backend fits your team's workflow." },
+      { "title": "SEO-ready architecture", "description": "Clean URLs, structured data, and sensible information architecture from day one." },
+      { "title": "Performance budget", "description": "We set and hold a performance budget so the site stays fast as it grows." }
+    ],
+    "workflow": [
+      { "title": "Discover", "description": "We learn your audience, goals, and existing analytics to find where the current site is leaking visitors." },
+      { "title": "Map & wireframe", "description": "Sitemap and low-fidelity wireframes get everyone aligned before visual design starts." },
+      { "title": "Design", "description": "High-fidelity design in your brand system, reviewed together in weekly working sessions." },
+      { "title": "Build & QA", "description": "Component-based development with cross-browser and accessibility testing baked in." },
+      { "title": "Launch & tune", "description": "We handle the launch, then watch real analytics for the first month and tune what needs tuning." }
+    ],
+    "technologies": ["Next.js", "React", "Tailwind CSS", "Sanity", "Contentful", "WordPress", "Webflow"],
+    "pricingCta": { "headline": "Most website engagements run 4–8 weeks.", "copy": "Tell us about your project and we'll send a fixed-scope estimate within two business days.", "ctaLabel": "Get a project estimate" },
+    "faq": [
+      { "question": "How long does a typical website project take?", "answer": "Most marketing sites take four to eight weeks from kickoff to launch, depending on page count and how much custom design work is involved." },
+      { "question": "Do you write the copy too?", "answer": "We can. Many clients bring their own copy, but our content team can draft or polish it as part of the engagement if you'd like a second set of eyes." },
+      { "question": "Will I be able to edit the site myself after launch?", "answer": "Yes — every site we build ships with a CMS and a short training session so your team can update content without touching code." },
+      { "question": "What if I already have a design system?", "answer": "Even better. We'll build within it, extending components where the site needs something your system doesn't have yet." }
+    ],
+    "relatedSlugs": ["ui-ux-design-services", "custom-web-application-development", "search-engine-optimization"]
+  },
+  {
+    "slug": "mobile-app-development",
+    "title": "Mobile App Development",
+    "shortDescription": "iOS and Android apps that feel native, ship on schedule, and don't buckle at scale.",
+    "icon": "device",
+    "heroHeadline": "An app people actually keep on their home screen.",
+    "heroSubcopy": "We design and build mobile apps for iOS and Android that feel considered from the first tap — and an engineering foundation that holds up once real users show up.",
+    "benefits": [
+      { "title": "One codebase, two platforms", "description": "Cross-platform builds mean feature parity between iOS and Android without doubling your budget." },
+      { "title": "Designed for real thumbs", "description": "Every flow is prototyped and tested on-device before a line of production code is written." },
+      { "title": "Built to scale past launch", "description": "We architect for the version of your app that has ten thousand users, not just the demo." },
+      { "title": "App store ready", "description": "We handle the submission process, store assets, and review guidelines so launch day isn't a scramble." }
+    ],
+    "features": [
+      { "title": "Cross-platform engineering", "description": "React Native builds that ship faster without feeling like a compromise on either platform." },
+      { "title": "Offline-first data layer", "description": "Apps that stay usable on a bad connection and sync cleanly when it recovers." },
+      { "title": "Push & lifecycle messaging", "description": "Notification strategy built in from day one, not bolted on after launch." },
+      { "title": "Analytics instrumentation", "description": "Event tracking mapped to your actual funnel, so you know what's working after launch." }
+    ],
+    "workflow": [
+      { "title": "Product strategy", "description": "We define the core flows worth building first and the ones that can wait for v2." },
+      { "title": "Prototype", "description": "Clickable prototypes tested with real users before full-scale development begins." },
+      { "title": "Design system", "description": "A component library tuned to iOS and Android platform conventions." },
+      { "title": "Build in sprints", "description": "Two-week sprints with a working build you can install and test after every cycle." },
+      { "title": "Submit & support", "description": "We manage store submission and stay on for a post-launch stabilization window." }
+    ],
+    "technologies": ["React Native", "Expo", "Swift", "Kotlin", "Firebase", "Node.js"],
+    "pricingCta": { "headline": "App builds typically run 10–16 weeks.", "copy": "Send us your product brief and we'll scope a phased roadmap with clear milestones.", "ctaLabel": "Scope my app" },
+    "faq": [
+      { "question": "Should I build native or cross-platform?", "answer": "For most product teams, cross-platform gets you to market faster with no meaningful difference in feel. We'll recommend native only if your app leans heavily on platform-specific hardware." },
+      { "question": "Do you handle App Store and Play Store submission?", "answer": "Yes, including store listing assets, privacy documentation, and responding to review feedback." },
+      { "question": "Can you build on top of an existing backend?", "answer": "Often, yes. We'll audit your current API and either integrate directly or recommend targeted changes." },
+      { "question": "What happens after launch?", "answer": "Every app engagement includes a 30-day stabilization window, and most clients move into a lightweight monthly retainer after that." }
+    ],
+    "relatedSlugs": ["custom-web-application-development", "ui-ux-design-services", "website-design-development"]
+  },
+  {
+    "slug": "search-engine-optimization",
+    "title": "Search Engine Optimization",
+    "shortDescription": "Sustainable rankings built on technical health, real content, and links worth having.",
+    "icon": "search",
+    "heroHeadline": "Ranking that keeps you up at night less, not more.",
+    "heroSubcopy": "We build SEO programs around the searches that actually convert for your business, then fix the technical foundation so your rankings hold instead of sliding back three months later.",
+    "benefits": [
+      { "title": "Grounded in your actual funnel", "description": "We chase keywords that lead to revenue, not vanity traffic that never converts." },
+      { "title": "Technical health first", "description": "Crawlability, site speed, and structured data get fixed before content strategy begins." },
+      { "title": "No black-hat shortcuts", "description": "Every tactic we use is one we're comfortable explaining to Google directly." },
+      { "title": "Reporting you'll actually read", "description": "Monthly reports focused on rankings and revenue impact, not vanity metrics." }
+    ],
+    "features": [
+      { "title": "Technical SEO audit", "description": "A full crawl and fix list covering indexation, speed, and structured data." },
+      { "title": "Keyword & content strategy", "description": "A content roadmap built around search intent and your existing authority." },
+      { "title": "On-page optimization", "description": "Titles, internal linking, and page structure tuned page by page." },
+      { "title": "Digital PR & link building", "description": "Earned links from relevant, credible publications — no link farms." }
+    ],
+    "workflow": [
+      { "title": "Audit", "description": "A full technical and content audit benchmarks where you stand today." },
+      { "title": "Strategy", "description": "We build a prioritized roadmap tied to the keywords with the clearest revenue path." },
+      { "title": "Fix & publish", "description": "Technical fixes ship alongside a steady cadence of optimized content." },
+      { "title": "Build authority", "description": "Outreach and digital PR earn links that move the needle." },
+      { "title": "Report & refine", "description": "Monthly reporting tracks rankings, traffic, and conversions, then adjusts the plan." }
+    ],
+    "technologies": ["Search Console", "Ahrefs", "Screaming Frog", "GA4", "Schema.org", "Core Web Vitals"],
+    "pricingCta": { "headline": "SEO is a compounding investment, not a one-time fix.", "copy": "We'll audit your current site for free and show you exactly where the opportunity is.", "ctaLabel": "Request a free audit" },
+    "faq": [
+      { "question": "How long until we see results?", "answer": "Technical fixes can move the needle within weeks. Meaningful ranking and traffic growth typically shows up in three to six months, and compounds from there." },
+      { "question": "Do you guarantee first-page rankings?", "answer": "No one honestly can — anyone who promises that is guessing. We commit to a transparent process and report on progress every month instead." },
+      { "question": "Will you write the content for us?", "answer": "Yes, our content team writes SEO-optimized pieces, or we can collaborate with your existing writers on briefs and structure." },
+      { "question": "Do you work with our existing dev team?", "answer": "Regularly. We'll hand off a prioritized fix list your engineers can implement, or implement it ourselves if that's easier." }
+    ],
+    "relatedSlugs": ["social-media-marketing", "email-marketing-services", "website-design-development"]
+  },
+  {
+    "slug": "email-marketing-services",
+    "title": "Email Marketing Services",
+    "shortDescription": "Lifecycle and campaign emails that read like a person wrote them, because one did.",
+    "icon": "mail",
+    "heroHeadline": "Email that people are glad to see land.",
+    "heroSubcopy": "We design and write lifecycle and campaign emails that sound like your brand, arrive at the right moment, and get measured on revenue, not just open rates.",
+    "benefits": [
+      { "title": "Strategy before templates", "description": "We map the customer lifecycle first, so every email earns its place in the sequence." },
+      { "title": "Deliverability, protected", "description": "List hygiene and sending practices that keep you out of the spam folder." },
+      { "title": "Segmentation that matters", "description": "Messages tailored to behavior, not just a first name merge tag." },
+      { "title": "Tested, not guessed", "description": "Ongoing A/B testing on subject lines, send times, and content." }
+    ],
+    "features": [
+      { "title": "Lifecycle automation", "description": "Welcome, onboarding, win-back, and post-purchase flows built to run on autopilot." },
+      { "title": "Campaign design", "description": "On-brand templates that render cleanly across every major inbox." },
+      { "title": "List segmentation", "description": "Behavioral and demographic segments that keep messages relevant." },
+      { "title": "Reporting dashboard", "description": "Clear visibility into revenue attributed to email, not just opens and clicks." }
+    ],
+    "workflow": [
+      { "title": "Audit", "description": "We review your current lists, flows, and deliverability health." },
+      { "title": "Map the lifecycle", "description": "Key customer moments get mapped to the emails that should accompany them." },
+      { "title": "Design & write", "description": "Templates and copy built in your brand voice, ready for review." },
+      { "title": "Automate", "description": "Flows get built and QA'd inside your ESP of choice." },
+      { "title": "Test & optimize", "description": "Ongoing testing keeps performance climbing month over month." }
+    ],
+    "technologies": ["Klaviyo", "HubSpot", "Mailchimp", "Braze", "SendGrid", "Customer.io"],
+    "pricingCta": { "headline": "Most flows pay for themselves within the first quarter.", "copy": "Share your current ESP and list size and we'll put together a proposal.", "ctaLabel": "Get an email proposal" },
+    "faq": [
+      { "question": "Which email platforms do you work with?", "answer": "We're deepest in Klaviyo and HubSpot, but we work comfortably across most major ESPs and can recommend a switch if yours is holding you back." },
+      { "question": "Do you write the copy?", "answer": "Yes — copywriting is included in every email engagement, matched to your brand voice." },
+      { "question": "Can you fix our deliverability issues?", "answer": "Usually. We start with a deliverability audit covering authentication, list hygiene, and sending patterns before building anything new." },
+      { "question": "Do you handle one-off campaigns or just automation?", "answer": "Both. Many clients start with lifecycle automation, then add us for ongoing campaign design and send strategy." }
+    ],
+    "relatedSlugs": ["social-media-marketing", "search-engine-optimization", "custom-web-application-development"]
+  },
+  {
+    "slug": "social-media-marketing",
+    "title": "Social Media Marketing",
+    "shortDescription": "Content and campaigns your audience actually wants to share.",
+    "icon": "share",
+    "heroHeadline": "A social presence people follow on purpose.",
+    "heroSubcopy": "We build social strategy, content, and paid campaigns around what your audience actually engages with, then double down on what's working instead of guessing month to month.",
+    "benefits": [
+      { "title": "Platform-native content", "description": "Content built for how each platform actually behaves, not one asset stretched across five." },
+      { "title": "A real content calendar", "description": "Planned, approved, and scheduled a month out, so nothing is ever a last-minute scramble." },
+      { "title": "Paid and organic, aligned", "description": "Your organic content and ad spend work from the same strategy instead of competing." },
+      { "title": "Community, actually managed", "description": "Comments and DMs get real, timely responses from someone who knows your brand." }
+    ],
+    "features": [
+      { "title": "Content strategy & calendar", "description": "A monthly content plan mapped to your goals and audience behavior." },
+      { "title": "Creative production", "description": "Graphics, short-form video, and copy produced in-house." },
+      { "title": "Paid social management", "description": "Campaign setup, targeting, and optimization across major ad platforms." },
+      { "title": "Community management", "description": "Day-to-day engagement that keeps your brand voice consistent and responsive." }
+    ],
+    "workflow": [
+      { "title": "Audit & benchmark", "description": "We review current channels and set realistic, specific goals." },
+      { "title": "Strategy", "description": "Platform priorities and content pillars get defined before anything is produced." },
+      { "title": "Produce & schedule", "description": "A month of content gets built, approved, and queued in advance." },
+      { "title": "Run paid campaigns", "description": "Targeted spend supports your best-performing organic content." },
+      { "title": "Report & iterate", "description": "Monthly performance reviews shape the next month's plan." }
+    ],
+    "technologies": ["Meta Ads Manager", "TikTok Ads", "LinkedIn Campaign Manager", "Later", "Sprout Social"],
+    "pricingCta": { "headline": "Retainers start with a 90-day strategic sprint.", "copy": "Tell us your platforms and goals and we'll map a content plan you can react to.", "ctaLabel": "See a sample plan" },
+    "faq": [
+      { "question": "Which platforms do you support?", "answer": "Instagram, TikTok, LinkedIn, X, Facebook, and Pinterest, prioritized based on where your audience actually spends time." },
+      { "question": "Do you shoot video content?", "answer": "Yes, our creative team produces short-form video in-house, and we can coordinate on-location shoots when needed." },
+      { "question": "How involved do we need to be?", "answer": "As involved as you'd like. Most clients review and approve a monthly content calendar, then let us run day-to-day execution." },
+      { "question": "Do you manage ad spend directly?", "answer": "Yes, we manage paid social campaigns end to end, with monthly reporting on spend and return." }
+    ],
+    "relatedSlugs": ["email-marketing-services", "search-engine-optimization", "ui-ux-design-services"]
+  },
+  {
+    "slug": "custom-web-application-development",
+    "title": "Custom Web Application Development",
+    "shortDescription": "Internal tools and SaaS products engineered around how your team actually works.",
+    "icon": "code",
+    "heroHeadline": "Software built around your workflow, not the other way around.",
+    "heroSubcopy": "We design and engineer custom web applications — internal tools, customer portals, and full SaaS products — with the same rigor a well-funded in-house engineering team would bring.",
+    "benefits": [
+      { "title": "Architecture that scales", "description": "We design the data model and infrastructure for where your product is headed, not just where it starts." },
+      { "title": "Full ownership, no lock-in", "description": "Clean, documented code in your own repository — nothing proprietary holding you hostage." },
+      { "title": "Security taken seriously", "description": "Authentication, authorization, and data handling built to hold up to a real audit." },
+      { "title": "Built with your team, not just for them", "description": "Regular working sessions keep your product and engineering leads in the loop at every stage." }
+    ],
+    "features": [
+      { "title": "Product architecture", "description": "Data modeling and system design scoped to your actual scale requirements." },
+      { "title": "API & integrations", "description": "Clean APIs and third-party integrations that don't become tomorrow's tech debt." },
+      { "title": "Admin & internal tooling", "description": "Purpose-built dashboards that replace spreadsheets and manual processes." },
+      { "title": "CI/CD & infrastructure", "description": "Automated testing and deployment pipelines set up from day one." }
+    ],
+    "workflow": [
+      { "title": "Discovery & scoping", "description": "We define the core problem and the smallest version of the product that solves it." },
+      { "title": "Architecture", "description": "Data model, system design, and tech stack get locked in before development starts." },
+      { "title": "Build in sprints", "description": "Two-week sprints with demos, so you always know exactly where the build stands." },
+      { "title": "QA & harden", "description": "Automated and manual testing, plus a security pass before launch." },
+      { "title": "Launch & support", "description": "We stay on for a stabilization period and can transition to an ongoing retainer." }
+    ],
+    "technologies": ["Next.js", "Node.js", "PostgreSQL", "GraphQL", "AWS", "Docker"],
+    "pricingCta": { "headline": "Custom builds are scoped in phases with clear milestones.", "copy": "Send us your product brief and we'll come back with a phased roadmap and estimate.", "ctaLabel": "Scope my project" },
+    "faq": [
+      { "question": "Can you work with our existing engineering team?", "answer": "Yes, we regularly embed alongside in-house teams, either leading a specific module or supplementing capacity during a crunch." },
+      { "question": "Who owns the code?", "answer": "You do, entirely. Everything lives in your repository from day one, with full documentation." },
+      { "question": "How do you handle scope changes mid-project?", "answer": "We work in two-week sprints specifically so scope changes are cheap to absorb — we re-prioritize the backlog rather than blowing up a fixed plan." },
+      { "question": "Do you offer ongoing support after launch?", "answer": "Yes, most clients move into a monthly retainer covering maintenance, monitoring, and continued feature work." }
+    ],
+    "relatedSlugs": ["mobile-app-development", "ui-ux-design-services", "website-design-development"]
+  },
+  {
+    "slug": "wordpress-website-development",
+    "title": "WordPress Website Development",
+    "shortDescription": "Flexible, fast WordPress builds your team can actually edit without breaking anything.",
+    "icon": "wordpress",
+    "heroHeadline": "WordPress, built the way it's supposed to be.",
+    "heroSubcopy": "We build custom WordPress sites on clean, modern themes — fast, secure, and genuinely easy for your team to edit without wrestling seventeen plugins to do it.",
+    "benefits": [
+      { "title": "Custom, not templated", "description": "A theme built around your brand and content, not a marketplace template with your logo dropped in." },
+      { "title": "A block editor that makes sense", "description": "Custom Gutenberg blocks so your team can build new pages without touching code." },
+      { "title": "Genuinely fast", "description": "Lean plugin stacks and caching that keep WordPress sites feeling as fast as anything static." },
+      { "title": "Hardened against the usual risks", "description": "Security best practices baked in from day one, with a maintenance plan to keep it that way." }
+    ],
+    "features": [
+      { "title": "Custom theme development", "description": "A theme built from scratch around your brand system, not a bloated marketplace pick." },
+      { "title": "Custom Gutenberg blocks", "description": "Editable blocks matched to how your team actually builds pages." },
+      { "title": "Performance tuning", "description": "Caching, image optimization, and a lean plugin footprint." },
+      { "title": "Security & maintenance", "description": "Hardened configuration plus optional ongoing update and monitoring plans." }
+    ],
+    "workflow": [
+      { "title": "Discover", "description": "We learn your content model and how your team wants to manage the site day to day." },
+      { "title": "Design", "description": "Custom design in your brand system, built for the WordPress block editor." },
+      { "title": "Build", "description": "Custom theme and block development, tested across devices and browsers." },
+      { "title": "Migrate content", "description": "Existing content gets migrated cleanly, with redirects mapped to protect SEO." },
+      { "title": "Launch & train", "description": "We launch the site and walk your team through editing it." }
+    ],
+    "technologies": ["WordPress", "PHP", "Advanced Custom Fields", "WooCommerce", "WP Engine"],
+    "pricingCta": { "headline": "Most WordPress builds launch within 5–7 weeks.", "copy": "Tell us about your current site and goals and we'll send a scoped proposal.", "ctaLabel": "Request a proposal" },
+    "faq": [
+      { "question": "Will this be easy for a non-technical team to update?", "answer": "That's the whole point of a custom build — you'll get custom blocks matched to how your team actually writes and publishes content." },
+      { "question": "Can you migrate our existing WordPress site?", "answer": "Yes, including content, media, and SEO-safe URL redirects." },
+      { "question": "Do you build WooCommerce stores?", "answer": "Yes, including custom checkout flows and integrations with your existing inventory or fulfillment systems." },
+      { "question": "Do you offer ongoing maintenance?", "answer": "Yes, optional monthly plans cover core and plugin updates, backups, and uptime monitoring." }
+    ],
+    "relatedSlugs": ["website-design-development", "ui-ux-design-services", "search-engine-optimization"]
+  },
+  {
+    "slug": "ui-ux-design-services",
+    "title": "UI/UX Design Services",
+    "shortDescription": "Interfaces that feel obvious in hindsight, backed by research, not guesswork.",
+    "icon": "pen",
+    "heroHeadline": "Design that makes the right choice feel obvious.",
+    "heroSubcopy": "We research, design, and test interfaces that reduce friction at every step — for marketing sites, products, and everything in between.",
+    "benefits": [
+      { "title": "Grounded in real research", "description": "User interviews and usability testing inform decisions, not just internal opinions." },
+      { "title": "Systems, not one-off screens", "description": "Every project builds toward a reusable design system, not a folder of disconnected files." },
+      { "title": "Accessible by default", "description": "WCAG-conscious design from the first wireframe, not a bolt-on audit at the end." },
+      { "title": "Handed off cleanly", "description": "Developer-ready files and specs that don't turn into a guessing game during build." }
+    ],
+    "features": [
+      { "title": "User research", "description": "Interviews, surveys, and usability testing that ground design decisions in evidence." },
+      { "title": "Product & UX strategy", "description": "Information architecture and flows mapped before visual design begins." },
+      { "title": "UI design & prototyping", "description": "High-fidelity, interactive prototypes ready for stakeholder review and testing." },
+      { "title": "Design systems", "description": "Component libraries in Figma that keep design and engineering in sync." }
+    ],
+    "workflow": [
+      { "title": "Research", "description": "We talk to your users and review existing analytics to find the real friction points." },
+      { "title": "Define", "description": "Findings turn into clear problem statements and success metrics." },
+      { "title": "Design", "description": "Wireframes evolve into high-fidelity, interactive prototypes." },
+      { "title": "Test", "description": "Usability testing validates directions before a single line of code is written." },
+      { "title": "Hand off", "description": "Developer-ready files, specs, and a component library ship to your engineering team." }
+    ],
+    "technologies": ["Figma", "FigJam", "Maze", "Framer", "Storybook"],
+    "pricingCta": { "headline": "Design engagements run 3–10 weeks depending on scope.", "copy": "Share your product or site and we'll recommend the right level of engagement.", "ctaLabel": "Talk to a designer" },
+    "faq": [
+      { "question": "Do you do research, or just visual design?", "answer": "Both — most engagements start with lightweight research to make sure we're solving the right problem before we design anything." },
+      { "question": "Can you design within our existing design system?", "answer": "Yes, and we're comfortable extending an existing system rather than starting from scratch." },
+      { "question": "What do we receive at the end of the project?", "answer": "Figma files, a component library where relevant, and developer-ready specs and prototypes." },
+      { "question": "Do you also build what you design?", "answer": "We can — many clients pair this service with our web, app, or custom application development teams for a seamless handoff." }
+    ],
+    "relatedSlugs": ["website-design-development", "mobile-app-development", "custom-web-application-development"]
+  }
+]

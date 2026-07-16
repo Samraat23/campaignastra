@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "maya-holbrook",
+    "name": "Maya Holbrook",
+    "role": "Founder & Creative Director",
+    "department": "Leadership",
+    "bio": "Maya founded Nimbus in 2016 after a decade leading brand and product design at two Bay Area startups. She still reviews every design that leaves the studio and believes the best agency work is invisible — it just makes the client look good.",
+    "experience": "14+ years in brand and product design",
+    "skills": ["Brand Strategy", "Design Direction", "Client Partnership"],
+    "social": { "linkedin": "#", "twitter": "#" }
+  },
+  {
+    "slug": "derek-osei",
+    "name": "Derek Osei",
+    "role": "Head of Engineering",
+    "department": "Engineering",
+    "bio": "Derek leads the engineering team and sets technical standards across every build. He spent six years at a mid-size fintech before joining Nimbus, and he's the person who insists on doing performance budgets even when nobody asks for them.",
+    "experience": "12+ years in full-stack engineering",
+    "skills": ["System Architecture", "React & Next.js", "Cloud Infrastructure"],
+    "social": { "linkedin": "#", "github": "#" }
+  },
+  {
+    "slug": "priya-chandra",
+    "name": "Priya Chandra",
+    "role": "Director of UX Research",
+    "department": "Design",
+    "bio": "Priya runs every research engagement at Nimbus, from five-user hallway tests to full quantitative studies. She trained as a cognitive psychologist before moving into product design, and it shows in how she reads a usability session.",
+    "experience": "10+ years in user research",
+    "skills": ["User Research", "Usability Testing", "Information Architecture"],
+    "social": { "linkedin": "#" }
+  },
+  {
+    "slug": "jonah-abrams",
+    "name": "Jonah Abrams",
+    "role": "Head of Growth Marketing",
+    "department": "Marketing",
+    "bio": "Jonah leads SEO, paid, and lifecycle marketing engagements. He came up running growth at a DTC brand and treats every campaign like it has to justify its own budget, because in his experience, it eventually does.",
+    "experience": "9+ years in performance marketing",
+    "skills": ["SEO Strategy", "Paid Acquisition", "Lifecycle Marketing"],
+    "social": { "linkedin": "#", "twitter": "#" }
+  },
+  {
+    "slug": "sofia-reyes",
+    "name": "Sofia Reyes",
+    "role": "Senior Product Designer",
+    "department": "Design",
+    "bio": "Sofia designs the interfaces for most of Nimbus's app and custom software engagements. She has a soft spot for design systems and can't leave a Figma file without naming every layer properly.",
+    "experience": "8 years in product design",
+    "skills": ["UI Design", "Design Systems", "Prototyping"],
+    "social": { "linkedin": "#", "dribbble": "#" }
+  },
+  {
+    "slug": "theo-lindqvist",
+    "name": "Theo Lindqvist",
+    "role": "Senior Software Engineer",
+    "department": "Engineering",
+    "bio": "Theo builds the custom web applications and integrations that keep Nimbus's more complex clients running smoothly. He's the team's go-to for anything involving a gnarly API or a legacy system nobody else wants to touch.",
+    "experience": "7 years in backend engineering",
+    "skills": ["Node.js", "API Design", "Database Architecture"],
+    "social": { "linkedin": "#", "github": "#" }
+  }
+]

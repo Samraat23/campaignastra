@@ -1,0 +1,21 @@
+{
+  "office": {
+    "name": "Nimbus Digital HQ",
+    "addressLines": ["412 Congress Avenue, Suite 300", "Austin, TX 78701"]
+  },
+  "phone": "+1 (512) 555-0148",
+  "email": "hello@nimbusdigital.example.com",
+  "businessHours": [
+    { "days": "Monday – Thursday", "hours": "9:00 AM – 6:00 PM CT" },
+    { "days": "Friday", "hours": "9:00 AM – 3:00 PM CT" },
+    { "days": "Saturday – Sunday", "hours": "Closed" }
+  ],
+  "mapEmbedPlaceholder": true,
+  "social": {
+    "twitter": "https://twitter.com/nimbusdigital",
+    "linkedin": "https://linkedin.com/company/nimbusdigital",
+    "instagram": "https://instagram.com/nimbusdigital",
+    "dribbble": "https://dribbble.com/nimbusdigital"
+  },
+  "responseTime": "We reply to every inquiry within one business day."
+}

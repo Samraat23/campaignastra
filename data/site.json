@@ -1,0 +1,28 @@
+{
+  "name": "Nimbus Digital",
+  "shortName": "Nimbus",
+  "tagline": "Marketing and product work that feels like it belongs to a bigger team.",
+  "logoText": "Nimbus",
+  "url": "https://nimbusdigital.example.com",
+  "seo": {
+    "titleTemplate": "%s | Nimbus Digital",
+    "defaultTitle": "Nimbus Digital — Digital Marketing & Product Studio",
+    "description": "Nimbus Digital is a digital marketing and product studio that builds websites, apps, and growth campaigns for teams who want enterprise-grade craft without the enterprise overhead.",
+    "keywords": ["digital agency", "web design", "app development", "SEO", "digital marketing", "UI/UX design"]
+  },
+  "colors": {
+    "background": "#F8FAFF",
+    "sky": "#3B82F6",
+    "lavender": "#A78BFA",
+    "slate": "#1E2433"
+  },
+  "social": {
+    "twitter": "https://twitter.com/nimbusdigital",
+    "linkedin": "https://linkedin.com/company/nimbusdigital",
+    "instagram": "https://instagram.com/nimbusdigital",
+    "dribbble": "https://dribbble.com/nimbusdigital"
+  },
+  "founded": 2016,
+  "clientsServed": 210,
+  "teamSize": 42
+}

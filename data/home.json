@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "eyebrow": "Digital marketing & product studio",
+    "headline": "Big-agency craft. Small-team warmth.",
+    "subcopy": "Nimbus Digital designs, builds, and grows digital products for teams who want the polish of an enterprise studio without losing the person on the other end of the email.",
+    "primaryCta": { "label": "Get a Free Quote", "href": "/contact" },
+    "secondaryCta": { "label": "See our work", "href": "/services" },
+    "trustLine": "Trusted by 210+ growing teams since 2016"
+  },
+  "trustedLogos": {
+    "label": "Teams who've grown with Nimbus",
+    "logos": ["Fieldnote", "Harbor & Co.", "Kindly", "Loop Systems", "Marlow", "Northwind Labs", "Petal", "Sundial"]
+  },
+  "stats": [
+    { "value": 210, "suffix": "+", "label": "Projects shipped" },
+    { "value": 96, "suffix": "%", "label": "Client retention" },
+    { "value": 42, "suffix": "", "label": "People on the team" },
+    { "value": 8, "suffix": "yrs", "label": "Average team tenure" }
+  ],
+  "about": {
+    "eyebrow": "Who we are",
+    "headline": "We're the team you wish was in-house.",
+    "copy": "Nimbus started in 2016 as three freelancers who kept getting asked for the same thing: work that looked like it came from a well-funded product team, at a price that made sense for a growing one. A decade later, that's still the whole pitch. We embed with your team, learn your business, and ship things that work.",
+    "points": [
+      "Senior strategists and builders only — no hand-offs to a junior bench",
+      "Fixed-fee, fixed-scope engagements with no surprise invoices",
+      "Async-friendly process that respects your team's time"
+    ],
+    "cta": { "label": "Meet the team", "href": "/team" }
+  },
+  "whyChooseUs": {
+    "eyebrow": "Why teams choose Nimbus",
+    "headline": "The parts of a big agency worth keeping, none of the parts that aren't.",
+    "items": [
+      { "title": "Senior talent, every time", "description": "Every engagement is staffed with people who've done this exact job before, not a rotating cast of juniors.", "icon": "badge" },
+      { "title": "Transparent, fixed pricing", "description": "You get a scope and a number up front. If something changes, we talk about it before it shows up on an invoice.", "icon": "wallet" },
+      { "title": "Built to hand off cleanly", "description": "Documented code, editable design systems, and no vendor lock-in. Everything we build is yours to run.", "icon": "handoff" },
+      { "title": "Data-backed decisions", "description": "We instrument what we ship, so the second sprint is informed by real usage, not a hunch.", "icon": "chart" }
+    ]
+  },
+  "faqTeaser": {
+    "eyebrow": "Good to know",
+    "headline": "Questions we hear before kickoff"
+  },
+  "newsletter": {
+    "eyebrow": "Stay in the loop",
+    "headline": "One useful email a month. That's the whole promise.",
+    "copy": "Field notes on marketing, product, and growth from the Nimbus team — no fluff, unsubscribe whenever.",
+    "cta": "Subscribe"
+  },
+  "contactCta": {
+    "headline": "Have a project brewing?",
+    "copy": "Tell us where you're stuck or where you want to go. We'll get back to you within one business day with next steps — no discovery-call runaround.",
+    "cta": { "label": "Start a conversation", "href": "/contact" }
+  }
+}
